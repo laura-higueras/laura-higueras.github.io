@@ -441,35 +441,34 @@ section h2 {
 
 #contact {
   border-top: 1px solid #e5e7eb;
-  text-align: center;
 }
 
 .contact-container {
   max-width: 750px;
   margin: 0 auto;
+  text-align: center;
+}
+
+.contact-container .section-label {
+  text-align: center;
 }
 
 .contact-container h2 {
   font-size: 2.3rem;
-  margin-bottom: 18px;
-}
-
-.contact-intro {
-  color: #64748b;
-  font-size: 1.05rem;
-  margin-bottom: 32px;
+  margin-bottom: 30px;
 }
 
 .contact-links {
   display: flex;
   justify-content: center;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 14px;
 }
 
 .contact-button {
   display: inline-block;
-  padding: 11px 20px;
+  padding: 12px 22px;
   border: 1px solid #dbe2ea;
   border-radius: 8px;
   color: #334155;
@@ -494,6 +493,7 @@ section h2 {
 
 .primary-button:hover {
   background: #1d4ed8;
+  border-color: #1d4ed8;
   color: #ffffff;
 }
 
