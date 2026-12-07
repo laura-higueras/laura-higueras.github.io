@@ -1,0 +1,188 @@
+/* ================================
+   LAURA HIGUERAS — DATA ANALYST
+   Portfolio Styles
+================================ */
+
+/* ---------- General ---------- */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  background-color: #ffffff;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+
+/* ---------- Hero Section ---------- */
+
+header {
+  min-height: 65vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 80px 30px;
+  background: #f8fafc;
+}
+
+header h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+header p:first-of-type {
+  font-size: 1.7rem;
+  font-weight: 500;
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+header p:last-of-type {
+  font-size: 1.05rem;
+  color: #64748b;
+}
+
+
+/* ---------- Sections ---------- */
+
+section {
+  padding: 90px 0;
+}
+
+section h2 {
+  font-size: 2rem;
+  color: #111827;
+  margin-bottom: 35px;
+}
+
+#about p {
+  max-width: 800px;
+  font-size: 1.15rem;
+  color: #475569;
+}
+
+
+/* ---------- Projects ---------- */
+
+#projects {
+  border-top: 1px solid #e5e7eb;
+}
+
+#projects article {
+  padding: 35px;
+  margin-bottom: 25px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#projects article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+#projects h3 {
+  font-size: 1.4rem;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+#projects article p:first-of-type {
+  color: #2563eb;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+#projects article p:last-of-type {
+  color: #64748b;
+}
+
+
+/* ---------- Skills ---------- */
+
+#skills {
+  border-top: 1px solid #e5e7eb;
+}
+
+#skills p {
+  background: #f8fafc;
+  padding: 25px;
+  border-radius: 12px;
+  color: #475569;
+  font-weight: 500;
+}
+
+
+/* ---------- Contact ---------- */
+
+#contact {
+  text-align: center;
+  border-top: 1px solid #e5e7eb;
+}
+
+#contact p {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+
+/* ---------- Footer ---------- */
+
+footer {
+  text-align: center;
+  padding: 35px;
+  background: #111827;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 768px) {
+
+  header {
+    min-height: 55vh;
+  }
+
+  header h1 {
+    font-size: 2.7rem;
+  }
+
+  header p:first-of-type {
+    font-size: 1.35rem;
+  }
+
+  main {
+    padding: 0 22px;
+  }
+
+  section {
+    padding: 60px 0;
+  }
+
+  #projects article {
+    padding: 25px;
+  }
+}
