@@ -331,7 +331,7 @@ section h2 {
 /* ---------- Skills ---------- */
 
 #skills {
-  border-top: 1px solid #e5e7eb;
+  border-top: none;
 }
 
 .skills-grid {
