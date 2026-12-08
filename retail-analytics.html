@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Retail Performance Analytics | Laura Higueras</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+
+    /* =========================
+       PROJECT PAGE
+    ========================= */
+
+    .case-study {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 70px 28px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 45px;
+      color: #2563eb;
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    .case-study-header {
+      max-width: 850px;
+      margin-bottom: 55px;
+    }
+
+    .case-study-header h1 {
+      font-size: clamp(42px, 6vw, 64px);
+      line-height: 1.08;
+      letter-spacing: -2px;
+      margin-bottom: 22px;
+    }
+
+    .case-study-description {
+      color: #6b7280;
+      font-size: 19px;
+      line-height: 1.75;
+      max-width: 800px;
+    }
+
+    .case-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 25px;
+    }
+
+    .case-tags span {
+      background: #eff6ff;
+      color: #2563eb;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+
+    /* SECTIONS */
+
+    .case-section {
+      padding: 48px 0;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    .case-section h2 {
+      font-size: 32px;
+      margin-bottom: 16px;
+    }
+
+    .case-section-intro {
+      color: #6b7280;
+      font-size: 17px;
+      line-height: 1.75;
+      max-width: 800px;
+      margin-bottom: 30px;
+    }
+
+
+    /* KPI RESULTS */
+
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 30px;
+    }
+
+    .result-card {
+      background: #f8fafc;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 24px 18px;
+    }
+
+    .result-number {
+      display: block;
+      color: #2563eb;
+      font-size: 27px;
+      font-weight: 800;
+      margin-bottom: 5px;
+    }
+
+    .result-label {
+      color: #6b7280;
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+
+    /* SQL */
+
+    .sql-analysis {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .sql-item h3 {
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    .sql-item p {
+      color: #6b7280;
+      line-height: 1.7;
+      margin-bottom: 15px;
+      max-width: 850px;
+    }
+
+    pre {
+      background: #111827;
+      color: #e5e7eb;
+      padding: 22px;
+      border-radius: 10px;
+      overflow-x: auto;
+      font-size: 13px;
+      line-height: 1.65;
+    }
+
+    code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    }
+
+
+    /* INSIGHTS */
+
+    .insight-box {
+      background: #eff6ff;
+      border-left: 4px solid #2563eb;
+      padding: 20px 22px;
+      border-radius: 0 10px 10px 0;
+      margin-top: 16px;
+    }
+
+    .insight-box strong {
+      display: block;
+      margin-bottom: 5px;
+      color: #1e40af;
+    }
+
+    .insight-box p {
+      color: #374151;
+      line-height: 1.65;
+    }
+
+
+    /* DASHBOARD */
+
+    .dashboard-image {
+      width: 100%;
+      margin-top: 25px;
+      border: 1px solid #e5e7eb;
+      border-radius: 14px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    }
+
+
+    /* PROCESS */
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 25px;
+    }
+
+    .process-step {
+      padding: 20px;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+    }
+
+    .process-number {
+      color: #2563eb;
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 7px;
+    }
+
+    .process-step h3 {
+      font-size: 16px;
+      margin-bottom: 7px;
+    }
+
+    .process-step p {
+      color: #6b7280;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+
+    /* RECOMMENDATIONS */
+
+    .recommendations {
+      padding-left: 20px;
+      color: #374151;
+    }
+
+    .recommendations li {
+      padding-left: 6px;
+      margin-bottom: 14px;
+      line-height: 1.7;
+    }
+
+
+    /* RESPONSIVE */
+
+    @media (max-width: 850px) {
+
+      .results-grid,
+      .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+    }
+
+    @media (max-width: 550px) {
+
+      .case-study {
+        padding: 45px 20px;
+      }
+
+      .results-grid,
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <nav>
+
+    <div class="nav-container">
+
+      <a href="index.html" class="logo">LH</a>
+
+      <div class="nav-links">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+
+    </div>
+
+  </nav>
+
+
+  <main class="case-study">
+
+    <a href="index.html#projects" class="back-link">
+      ← Back to Portfolio
+    </a>
+
+
+    <!-- HEADER -->
+
+    <div class="case-study-header">
+
+      <div class="case-tags">
+        <span>SQL</span>
+        <span>MySQL</span>
+        <span>Power BI</span>
+        <span>DAX</span>
+        <span>Data Modeling</span>
+      </div>
+
+      <h1>Retail Performance Analytics</h1>
+
+      <p class="case-study-description">
+        An end-to-end retail analytics project combining SQL, MySQL,
+        data validation, business analysis, DAX, and Power BI to evaluate
+        revenue growth, profitability, store performance, product trends,
+        customer behavior, and returns.
+      </p>
+
+    </div>
+
+
+    <!-- OVERVIEW -->
+
+    <section class="case-section">
+
+      <p class="section-label">PROJECT OVERVIEW</p>
+
+      <h2>From raw transactions to business insights.</h2>
+
+      <p class="case-section-intro">
+        The objective of this project was to analyze retail transaction data
+        and identify the factors driving business performance. I used MySQL
+        to clean, validate, join, and analyze the data before building a
+        Power BI semantic model and executive dashboard to communicate the
+        most important findings.
+      </p>
+
+
+      <div class="process-grid">
+
+        <div class="process-step">
+          <p class="process-number">01</p>
+          <h3>Data Preparation</h3>
+          <p>
+            Imported and validated transaction, product, customer,
+            store, and return data in MySQL.
+          </p>
+        </div>
+
+        <div class="process-step">
+          <p class="process-number">02</p>
+          <h3>SQL Analysis</h3>
+          <p>
+            Analyzed revenue, profitability, stores, products,
+            customers, growth, and returns.
+          </p>
+        </div>
+
+        <div class="process-step">
+          <p class="process-number">03</p>
+          <h3>Data Modeling</h3>
+          <p>
+            Built a Power BI semantic model with relationships,
+            a Date table, and reusable DAX measures.
+          </p>
+        </div>
+
+        <div class="process-step">
+          <p class="process-number">04</p>
+          <h3>Visualization</h3>
+          <p>
+            Designed an executive dashboard focused on business
+            performance and growth drivers.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- KEY RESULTS -->
+
+    <section class="case-section">
+
+      <p class="section-label">KEY RESULTS</p>
+
+      <h2>Business performance at a glance.</h2>
+
+
+      <div class="results-grid">
+
+        <div class="result-card">
+          <span class="result-number">$1.76M</span>
+          <span class="result-label">Total Revenue</span>
+        </div>
+
+        <div class="result-card">
+          <span class="result-number">$1.05M</span>
+          <span class="result-label">Total Profit</span>
+        </div>
+
+        <div class="result-card">
+          <span class="result-number">59.67%</span>
+          <span class="result-label">Profit Margin</span>
+        </div>
+
+        <div class="result-card">
+          <span class="result-number">0.99%</span>
+          <span class="result-label">Return Rate</span>
+        </div>
+
+        <div class="result-card">
+          <span class="result-number">+112.18%</span>
+          <span class="result-label">1998 YoY Revenue Growth</span>
+        </div>
+
+        <div class="result-card">
+          <span class="result-number">+8.4%</span>
+          <span class="result-label">Same-Store Growth</span>
+        </div>
+
+        <div class="result-card">
+          <span class="result-number">13 → 24</span>
+          <span class="result-label">Active Stores</span>
+        </div>
+
+        <div class="result-card">
+          <span class="result-number">92.5%</span>
+          <span class="result-label">
+            Incremental Revenue Growth from New Stores
+          </span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- SQL ANALYSIS -->
+
+    <section class="case-section">
+
+      <p class="section-label">SQL ANALYSIS</p>
+
+      <h2>Investigating what drove growth.</h2>
+
+      <p class="case-section-intro">
+        SQL was used to move beyond topline KPIs and determine where
+        performance came from, how existing stores were performing,
+        and how much growth was attributable to expansion.
+      </p>
+
+
+      <div class="sql-analysis">
+
+
+        <!-- QUERY 1 -->
+
+        <div class="sql-item">
+
+          <h3>Year-over-Year Performance</h3>
+
+          <p>
+            Revenue increased from approximately $565K in 1997 to
+            $1.20M in 1998, representing 112.18% year-over-year growth.
+          </p>
+
+<pre><code>SELECT
+    YEAR(transaction_date) AS year,
+    ROUND(SUM(revenue), 2) AS revenue,
+    ROUND(SUM(profit), 2) AS profit,
+    ROUND(
+        SUM(profit) / SUM(revenue) * 100,
+        2
+    ) AS profit_margin
+FROM vw_sales_analysis
+GROUP BY YEAR(transaction_date)
+ORDER BY year;</code></pre>
+
+        </div>
+
+
+        <!-- QUERY 2 -->
+
+        <div class="sql-item">
+
+          <h3>Same-Store Growth</h3>
+
+          <p>
+            To separate organic growth from expansion, I compared stores
+            operating in both years. Existing stores generated approximately
+            8.4% revenue growth.
+          </p>
+
+<pre><code>SELECT
+    ROUND(SUM(revenue_1997), 2)
+        AS same_store_revenue_1997,
+
+    ROUND(SUM(revenue_1998), 2)
+        AS same_store_revenue_1998,
+
+    ROUND(
+        (
+            SUM(revenue_1998)
+            / SUM(revenue_1997) - 1
+        ) * 100,
+        2
+    ) AS same_store_growth_pct
+
+FROM store_yoy_analysis
+WHERE revenue_1997 > 0
+  AND revenue_1998 > 0;</code></pre>
+
+          <div class="insight-box">
+
+            <strong>Key Insight</strong>
+
+            <p>
+              Overall revenue increased 112.18%, but existing stores grew
+              only 8.4%. This indicated that the majority of growth was
+              being generated by store expansion rather than purely
+              stronger performance at existing locations.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- QUERY 3 -->
+
+        <div class="sql-item">
+
+          <h3>New vs. Existing Store Contribution</h3>
+
+          <p>
+            I then quantified how much of 1998 revenue came from locations
+            that were not active in 1997.
+          </p>
+
+<pre><code>SELECT
+    CASE
+        WHEN revenue_1997 > 0
+            THEN 'Existing Stores'
+        ELSE 'New Stores'
+    END AS store_status,
+
+    ROUND(SUM(revenue_1998), 2) AS revenue,
+
+    ROUND(
+        SUM(revenue_1998)
+        / SUM(SUM(revenue_1998)) OVER () * 100,
+        2
+    ) AS revenue_share_pct
+
+FROM store_yoy_analysis
+
+GROUP BY
+    CASE
+        WHEN revenue_1997 > 0
+            THEN 'Existing Stores'
+        ELSE 'New Stores'
+    END;</code></pre>
+
+          <div class="insight-box">
+
+            <strong>Expansion was the primary growth driver.</strong>
+
+            <p>
+              Active stores increased from 13 to 24, and approximately
+              92.5% of incremental revenue growth came from new stores.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- QUERY 4 -->
+
+        <div class="sql-item">
+
+          <h3>Product Brand Performance</h3>
+
+          <p>
+            Brand-level analysis showed a diversified revenue base.
+            Hermanos was the highest-revenue brand, but represented only
+            3.21% of total revenue.
+          </p>
+
+<pre><code>SELECT
+    product_brand,
+
+    ROUND(SUM(revenue), 2) AS revenue,
+
+    ROUND(SUM(profit), 2) AS profit,
+
+    ROUND(
+        SUM(revenue)
+        / SUM(SUM(revenue)) OVER () * 100,
+        2
+    ) AS revenue_share_pct
+
+FROM vw_sales_analysis
+
+GROUP BY product_brand
+ORDER BY revenue DESC;</code></pre>
+
+        </div>
+
+
+      </div>
+
+    </section>
+
+
+    <!-- POWER BI -->
+
+    <section class="case-section">
+
+      <p class="section-label">POWER BI</p>
+
+      <h2>Executive Performance Dashboard</h2>
+
+      <p class="case-section-intro">
+        After completing and validating the SQL analysis, I created a
+        Power BI semantic model and DAX measures to make the analysis
+        interactive. The dashboard summarizes financial performance,
+        store growth, brand performance, returns, and the key drivers
+        behind the 1998 revenue increase.
+      </p>
+
+
+      <img
+        src="retail-dashboard.png"
+        alt="Retail Performance Power BI Executive Dashboard"
+        class="dashboard-image"
+      >
+
+    </section>
+
+
+    <!-- RECOMMENDATIONS -->
+
+    <section class="case-section">
+
+      <p class="section-label">BUSINESS IMPLICATIONS</p>
+
+      <h2>Turning the analysis into action.</h2>
+
+      <ul class="recommendations">
+
+        <li>
+          <strong>Continue evaluating expansion opportunities:</strong>
+          new locations were responsible for approximately 92.5% of
+          incremental revenue growth.
+        </li>
+
+        <li>
+          <strong>Protect same-store performance:</strong>
+          existing stores still achieved 8.4% growth, with Spokane and
+          Seattle leading at 22.6% and 20.3%, respectively.
+        </li>
+
+        <li>
+          <strong>Investigate underperforming locations:</strong>
+          Salem and Yakima experienced approximately 4.6% and 4.5%
+          revenue declines.
+        </li>
+
+        <li>
+          <strong>Maintain profitability while scaling:</strong>
+          the business maintained a profit margin near 60% despite
+          substantial expansion.
+        </li>
+
+        <li>
+          <strong>Monitor product returns:</strong>
+          the overall return rate remained low at approximately 1%,
+          but product-level return analysis can help identify isolated
+          quality or customer-experience issues.
+        </li>
+
+      </ul>
+
+    </section>
+
+
+    <!-- TOOLS -->
+
+    <section class="case-section">
+
+      <p class="section-label">TOOLS & METHODS</p>
+
+      <h2>Technical toolkit.</h2>
+
+      <div class="case-tags">
+        <span>SQL</span>
+        <span>MySQL</span>
+        <span>Power BI</span>
+        <span>DAX</span>
+        <span>Data Cleaning</span>
+        <span>Data Validation</span>
+        <span>Data Modeling</span>
+        <span>Business Intelligence</span>
+        <span>Data Visualization</span>
+        <span>Business Storytelling</span>
+      </div>
+
+    </section>
+
+
+  </main>
+
+
+  <footer>
+    <p>© 2026 Laura Higueras</p>
+  </footer>
+
+</body>
+
+</html>
