@@ -1,457 +1,630 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Laura Higueras | Data Analyst</title>
+
+  <link rel="stylesheet" href="style.css">
 </head>
-  
-<link rel="stylesheet" href="style.css">
-  
+
 <body>
 
-<nav>
-  <div class="nav-container">
-    <a href="#" class="logo">LH</a>
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="nav-container">
 
-    <div class="nav-links">
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
+      <a href="#" class="logo">LH</a>
+
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+
     </div>
-  </div>
-</nav>
-  
+  </nav>
+
+
+  <!-- HERO -->
   <header>
     <h1>Laura Higueras</h1>
-    <p>Data Analyst</p>
-    <p>SQL • Python • Power BI • Tableau • Excel</p>
+
+    <p class="hero-role">Data Analyst</p>
+
+    <p class="hero-skills">
+      SQL • Python • Power BI • Tableau • Excel
+    </p>
   </header>
+
 
   <main>
 
+    <!-- ABOUT -->
     <section id="about">
-  <p class="section-label">ABOUT ME</p>
-  <h2>Turning data into actionable insights.</h2>
 
-  <p>
-    I'm a Data Analyst with experience using data to uncover trends,
-    evaluate performance, and support business decisions across healthcare,
-    e-commerce, marketing, and consulting. I work with SQL, Python,
-    Power BI, Tableau, and Excel to analyze complex datasets and communicate
-    findings through clear visualizations and data storytelling.
-  </p>
-</section>
+      <p class="section-label">ABOUT ME</p>
+
+      <h2>Turning data into actionable insights.</h2>
+
+      <p class="about-text">
+        I'm a Data Analyst with experience using data to uncover trends,
+        evaluate performance, and support business decisions across healthcare,
+        e-commerce, marketing, and consulting. I work with SQL, Python,
+        Power BI, Tableau, and Excel to analyze complex datasets and communicate
+        findings through clear visualizations and data storytelling.
+      </p>
+
+    </section>
+
+
+    <!-- PROJECTS -->
     <section id="projects">
-      <section id="projects">
-  <div class="section-heading">
-    <p class="section-label">PORTFOLIO</p>
-    <h2>Featured Projects</h2>
-    <p class="section-intro">
-      A selection of data analytics projects demonstrating how I use data
-      to uncover insights, solve business problems, and support decision-making.
-    </p>
-  </div>
 
-  <div class="project-grid">
+      <div class="section-heading">
 
-    <div class="project-visual">
-    <img src="retail-dashboard.png"
-         alt="Retail Analytics Power BI Executive Dashboard">
-</div>
+        <p class="section-label">PORTFOLIO</p>
 
-      <div class="project-content">
-        <div class="project-tags">
-          <span>SQL</span>
-          <span>Power BI</span>
-          <span>DAX</span>
-        </div>
+        <h2>Featured Projects</h2>
 
-        <h3>Retail Performance Executive Dashboard</h3>
-
-        <p>
-          Analyzing e-commerce sales, profitability, customer behavior,
-          and product performance to identify trends and growth opportunities.
+        <p class="section-intro">
+          A selection of data analytics projects demonstrating how I use data
+          to uncover insights, solve business problems, and support decision-making.
         </p>
 
-        <a href="retail-analytics.html" class="project-link">
-    View Project →
-</a>
-      </div>
-    </article>
-
-
-    <article class="project-card">
-      <div class="project-visual">
-        <span>Analysis Preview Coming Soon</span>
       </div>
 
-      <div class="project-content">
-        <div class="project-tags">
-          <span>Python</span>
-          <span>Pandas</span>
-          <span>Data Visualization</span>
-        </div>
 
-        <h3>Product & Marketing Analytics</h3>
-
-        <p>
-          Exploring product and marketing performance to uncover patterns
-          in customer engagement, conversion, and overall performance.
-        </p>
-
-        <a href="#" class="project-link">View Project →</a>
-      </div>
-    </article>
+      <div class="project-grid">
 
 
-    <article class="project-card">
-      <div class="project-visual">
-        <span>Forecast Preview Coming Soon</span>
-      </div>
+        <!-- PROJECT 1 -->
+        <article class="project-card">
 
-      <div class="project-content">
-        <div class="project-tags">
-          <span>Python</span>
-          <span>Forecasting</span>
-          <span>Predictive Modeling</span>
-        </div>
+          <div class="project-visual">
+            <img
+              src="retail-dashboard.png"
+              alt="Retail Performance Power BI Executive Dashboard"
+            >
+          </div>
 
-        <h3>Demand Forecasting</h3>
+          <div class="project-content">
 
-        <p>
-          Using historical data and predictive techniques to forecast
-          future demand and support data-driven planning.
-        </p>
+            <div class="project-tags">
+              <span>SQL</span>
+              <span>Power BI</span>
+              <span>DAX</span>
+            </div>
 
-        <a href="#" class="project-link">View Project →</a>
-      </div>
-    </article>
+            <h3>Retail Performance Executive Dashboard</h3>
 
+            <p>
+              Analyzing retail sales, profitability, store performance,
+              customer behavior, and product trends to identify key growth
+              drivers and support executive decision-making.
+            </p>
 
-    <article class="project-card">
-      <div class="project-visual">
-        <span>Dashboard Preview Coming Soon</span>
-      </div>
+            <a
+              href="retail-analytics.html"
+              class="project-link"
+            >
+              View Project →
+            </a>
 
-      <div class="project-content">
-        <div class="project-tags">
-          <span>SQL</span>
-          <span>Python</span>
-          <span>Power BI</span>
-        </div>
+          </div>
 
-        <h3>Healthcare Analytics</h3>
-
-        <p>
-          Analyzing healthcare data to identify utilization patterns,
-          trends, and insights that can support better decision-making.
-        </p>
-
-        <a href="#" class="project-link">View Project →</a>
-      </div>
-    </article>
-
-  </div>
-</section>
-
-<section id="experience">
-  <div class="section-heading">
-    <p class="section-label">EXPERIENCE</p>
-    <h2>Professional Experience</h2>
-    <p class="section-intro">
-      Applying data analytics to solve business problems across healthcare,
-      e-commerce, digital marketing, and consulting.
-    </p>
-  </div>
-
-  <div class="experience-list">
-
-    <!-- Neurocrine Biosciences -->
-    <article class="experience-item">
-      <div class="experience-header">
-        <div>
-          <h3>Neurocrine Biosciences</h3>
-          <p class="experience-role">Commercial Insights & Analytics Intern</p>
-        </div>
-        <span class="experience-date">Jun 2026 – Aug 2026</span>
-      </div>
-
-      <ul class="experience-bullets">
-        <li>
-          Analyzed large-scale IQVIA medical claims, prescription, HCP, and sales
-          data in Databricks using Python, SQL, and Excel, performing data
-          validation and quality checks to ensure accuracy and consistency across
-          datasets and identify trends, brand performance drivers, and commercial
-          opportunities for INGREZZA.
-        </li>
-        <li>
-          Developed a data-driven HCP segmentation and prioritization approach
-          to identify high-potential VMAT2i prescribers early and support field
-          execution, sales engagement, and commercial strategy.
-        </li>
-        <li>
-          Translated business questions into structured analyses and actionable
-          commercial insights that supported strategic planning and
-          cross-functional decision-making.
-        </li>
-        <li>
-          Presented findings and recommendations to senior leadership through
-          clear visualizations and business-focused storytelling.
-        </li>
-      </ul>
-    </article>
+        </article>
 
 
-    <!-- Readerlink -->
-    <article class="experience-item">
-      <div class="experience-header">
-        <div>
-          <h3>Readerlink Distribution Services</h3>
-          <p class="experience-role">
-            Digital Growth Strategist
-            <span class="promotion">
-              (Promoted from Digital Marketing Specialist)
+        <!-- PROJECT 2 -->
+        <article class="project-card">
+
+          <div class="project-visual">
+            <img
+              src="customer-segmentation-preview.png"
+              alt="Customer Segmentation and Marketing Analytics"
+            >
+          </div>
+
+          <div class="project-content">
+
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Pandas</span>
+              <span>RFM Analysis</span>
+              <span>Statistical Analysis</span>
+            </div>
+
+            <h3>Customer Segmentation & Marketing Analytics</h3>
+
+            <p>
+              Analyzing customer purchasing behavior to identify high-value
+              segments, evaluate repeat purchasing and retention, and develop
+              targeted marketing recommendations.
+            </p>
+
+            <a
+              href="https://github.com/laura-higueras/customer-segmentation-marketing-analytics"
+              target="_blank"
+              class="project-link"
+            >
+              View Project →
+            </a>
+
+          </div>
+
+        </article>
+
+
+        <!-- PROJECT 3 -->
+        <article class="project-card">
+
+          <div class="project-visual project-placeholder">
+            <span>Forecast Preview Coming Soon</span>
+          </div>
+
+          <div class="project-content">
+
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Forecasting</span>
+              <span>Predictive Modeling</span>
+            </div>
+
+            <h3>Demand Forecasting & Predictive Analytics</h3>
+
+            <p>
+              Building and evaluating forecasting models to predict future
+              demand, identify seasonal patterns, and support inventory and
+              business planning.
+            </p>
+
+            <span class="project-link project-coming-soon">
+              Coming Soon
             </span>
+
+          </div>
+
+        </article>
+
+
+      </div>
+
+    </section>
+
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+
+      <div class="section-heading">
+
+        <p class="section-label">EXPERIENCE</p>
+
+        <h2>Professional Experience</h2>
+
+        <p class="section-intro">
+          Applying data analytics to solve business problems across healthcare,
+          e-commerce, digital marketing, and consulting.
+        </p>
+
+      </div>
+
+
+      <div class="experience-list">
+
+
+        <!-- NEUROCRINE -->
+        <article class="experience-item">
+
+          <div class="experience-header">
+
+            <div>
+              <h3>Neurocrine Biosciences</h3>
+
+              <p class="experience-role">
+                Commercial Insights & Analytics Intern
+              </p>
+            </div>
+
+            <span class="experience-date">
+              Jun 2026 – Aug 2026
+            </span>
+
+          </div>
+
+          <ul class="experience-bullets">
+
+            <li>
+              Analyzed large-scale IQVIA medical claims, prescription, HCP,
+              and sales data in Databricks using Python, SQL, and Excel,
+              performing data validation and quality checks to identify trends,
+              brand performance drivers, and commercial opportunities for INGREZZA.
+            </li>
+
+            <li>
+              Developed a data-driven HCP segmentation and prioritization
+              approach to identify high-potential VMAT2i prescribers early
+              and support field execution, sales engagement, and commercial strategy.
+            </li>
+
+            <li>
+              Translated business questions into structured analyses and
+              actionable commercial insights that supported strategic planning
+              and cross-functional decision-making.
+            </li>
+
+            <li>
+              Presented findings and recommendations to senior leadership
+              through clear visualizations and business-focused storytelling.
+            </li>
+
+          </ul>
+
+        </article>
+
+
+        <!-- READERLINK -->
+        <article class="experience-item">
+
+          <div class="experience-header">
+
+            <div>
+
+              <h3>Readerlink Distribution Services</h3>
+
+              <p class="experience-role">
+                Digital Growth Strategist
+                <span class="promotion">
+                  (Promoted from Digital Marketing Specialist)
+                </span>
+              </p>
+
+            </div>
+
+            <span class="experience-date">
+              Jan 2022 – Jan 2025
+            </span>
+
+          </div>
+
+          <ul class="experience-bullets">
+
+            <li>
+              Led and analyzed e-commerce, organic and paid media campaigns
+              across display, social, search, video, web, email, and CRM
+              channels, conducting funnel and KPI analysis to identify
+              performance gaps and improve sales, customer engagement,
+              and brand awareness.
+            </li>
+
+            <li>
+              Managed Amazon Vendor account, generating $200K+ profit;
+              optimized listings, storefronts, and ads with BI tools
+              for higher visibility and conversions.
+            </li>
+
+            <li>
+              Enhanced omnichannel experience across major retailers including
+              Amazon, Target, Walmart, Sam's Club, BJ's, and Costco.
+            </li>
+
+            <li>
+              Oversaw 8 websites, improving speed by 350% and cutting
+              bounce rate 50% through data-driven UX improvements.
+            </li>
+
+          </ul>
+
+        </article>
+
+
+        <!-- GNC -->
+        <article class="experience-item">
+
+          <div class="experience-header">
+
+            <div>
+              <h3>GNC</h3>
+              <p class="experience-role">Digital Analyst Intern</p>
+            </div>
+
+            <span class="experience-date">
+              May 2021 – Aug 2021
+            </span>
+
+          </div>
+
+          <ul class="experience-bullets">
+
+            <li>
+              Implemented GA4 across U.S. and Canada sites supporting
+              $210M in net sales, improving e-commerce tracking and reporting.
+            </li>
+
+            <li>
+              Configured and optimized Google Tag Manager tags, triggers,
+              and variables to capture richer user interaction data.
+            </li>
+
+            <li>
+              Used JavaScript, HTML, and CSS to troubleshoot website and
+              tracking issues and make data-driven recommendations.
+            </li>
+
+          </ul>
+
+        </article>
+
+
+        <!-- KPMG -->
+        <article class="experience-item">
+
+          <div class="experience-header">
+
+            <div>
+              <h3>KPMG</h3>
+              <p class="experience-role">Data Analyst Intern</p>
+            </div>
+
+            <span class="experience-date">
+              Jun 2020 – Aug 2020
+            </span>
+
+          </div>
+
+          <ul class="experience-bullets">
+
+            <li>
+              Audited more than 7,000 customer records, identifying over
+              200 data quality and integrity issues and recommending fixes
+              projected to improve accuracy by 15%.
+            </li>
+
+            <li>
+              Surfaced actionable insights on customer behavior and retention
+              and translated findings into business recommendations.
+            </li>
+
+            <li>
+              Developed Power BI dashboards, Excel visualizations, and
+              performance reports to communicate insights to stakeholders.
+            </li>
+
+          </ul>
+
+        </article>
+
+
+      </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="skills">
+
+      <div class="section-heading">
+
+        <p class="section-label">SKILLS</p>
+
+        <h2>Technical Skills</h2>
+
+        <p class="section-intro">
+          Tools and technologies I use to analyze data, build visualizations,
+          develop models, and communicate insights.
+        </p>
+
+      </div>
+
+
+      <div class="skills-grid">
+
+
+        <div class="skill-category">
+
+          <h3>Programming & Data</h3>
+
+          <div class="skill-list">
+            <span>Python</span>
+            <span>SQL</span>
+            <span>R</span>
+            <span>Google BigQuery</span>
+            <span>Databricks</span>
+          </div>
+
+        </div>
+
+
+        <div class="skill-category">
+
+          <h3>Visualization & BI</h3>
+
+          <div class="skill-list">
+            <span>Power BI</span>
+            <span>Tableau</span>
+            <span>Excel</span>
+            <span>Google Analytics</span>
+          </div>
+
+        </div>
+
+
+        <div class="skill-category">
+
+          <h3>Analytics & Modeling</h3>
+
+          <div class="skill-list">
+            <span>Data Cleaning</span>
+            <span>Data Validation</span>
+            <span>Statistical Analysis</span>
+            <span>Hypothesis Testing</span>
+            <span>Regression Modeling</span>
+            <span>Customer Segmentation</span>
+            <span>Predictive Modeling</span>
+            <span>Forecasting</span>
+          </div>
+
+        </div>
+
+
+        <div class="skill-category">
+
+          <h3>Platforms & Business</h3>
+
+          <div class="skill-list">
+            <span>AWS</span>
+            <span>GCP</span>
+            <span>CRM</span>
+            <span>Amazon Vendor</span>
+          </div>
+
+        </div>
+
+
+      </div>
+
+    </section>
+
+
+    <!-- EDUCATION -->
+    <section id="education">
+
+      <div class="section-heading">
+
+        <p class="section-label">EDUCATION</p>
+
+        <h2>Education</h2>
+
+      </div>
+
+
+      <div class="education-list">
+
+
+        <!-- SDSU -->
+        <article class="education-item">
+
+          <div class="education-header">
+
+            <div>
+              <h3>San Diego State University</h3>
+
+              <p class="education-school">
+                Fowler College of Business
+              </p>
+            </div>
+
+            <span class="education-date">
+              Aug 2025 – Dec 2026
+            </span>
+
+          </div>
+
+          <p class="education-degree">
+            Master of Business Administration (MBA)
           </p>
+
+          <p class="education-detail">
+            Specialization in Information Systems • GPA: 3.93
+          </p>
+
+        </article>
+
+
+        <!-- CREIGHTON -->
+        <article class="education-item">
+
+          <div class="education-header">
+
+            <div>
+              <h3>Creighton University</h3>
+
+              <p class="education-school">
+                Heider College of Business
+              </p>
+            </div>
+
+            <span class="education-date">
+              Dec 2021
+            </span>
+
+          </div>
+
+          <p class="education-degree">
+            Bachelor of Science
+          </p>
+
+          <p class="education-detail">
+            Business Intelligence & Analytics, Marketing • GPA: 4.0
+          </p>
+
+        </article>
+
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact">
+
+      <div class="contact-container">
+
+        <p class="section-label">CONTACT</p>
+
+        <h2>Let's Connect</h2>
+
+        <div class="contact-links">
+
+          <a
+            href="mailto:lauri.higueras@gmail.com"
+            class="contact-button primary-button"
+          >
+            Email Me
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/laura-higueras/"
+            target="_blank"
+            class="contact-button"
+          >
+            LinkedIn
+          </a>
+
+          <a
+            href="https://github.com/laura-higueras"
+            target="_blank"
+            class="contact-button"
+          >
+            GitHub
+          </a>
+
+          <a
+            href="Laura%20Higueras%20-%20Resume.pdf"
+            target="_blank"
+            class="contact-button"
+          >
+            View Resume
+          </a>
+
         </div>
-        <span class="experience-date">Jan 2022 – Jan 2025</span>
+
       </div>
 
-      <ul class="experience-bullets">
-        <li>
-          Led and analyzed e-commerce, organic and paid media campaigns across
-          display, social, search, video, web, email, and CRM channels,
-          conducting funnel and KPI analysis to identify performance gaps and
-          improve sales, customer engagement, and brand awareness.
-        </li>
-        <li>
-          Managed Amazon Vendor account, generating $200K+ profit; optimized
-          listings, storefronts, and ads with BI tools for higher visibility
-          and conversions.
-        </li>
-        <li>
-          Enhanced omnichannel experience across major retailers including
-          Amazon, Target, Walmart, Sam's Club, BJ's, and Costco.
-        </li>
-        <li>
-          Oversaw 8 websites, improving speed by 350% and cutting bounce rate
-          50% via data-driven UX improvements.
-        </li>
-      </ul>
-    </article>
-
-
-    <!-- GNC -->
-    <article class="experience-item">
-      <div class="experience-header">
-        <div>
-          <h3>GNC</h3>
-          <p class="experience-role">Digital Analyst Intern</p>
-        </div>
-        <span class="experience-date">May 2021 – Aug 2021</span>
-      </div>
-
-      <ul class="experience-bullets">
-        <li>
-          Implemented GA4 across U.S. & Canada sites supporting $210M net sales,
-          improving e-commerce tracking and reporting.
-        </li>
-        <li>
-          Configured and optimized Google Tag Manager tags, triggers, and
-          variables to capture richer user interaction data.
-        </li>
-        <li>
-          Utilized JavaScript, HTML, and CSS languages to fix errors in website
-          and tags and make recommendations for the company.
-        </li>
-      </ul>
-    </article>
-
-
-    <!-- KPMG -->
-    <article class="experience-item">
-      <div class="experience-header">
-        <div>
-          <h3>KPMG</h3>
-          <p class="experience-role">Data Analyst Intern</p>
-        </div>
-        <span class="experience-date">Jun 2020 – Aug 2020</span>
-      </div>
-
-      <ul class="experience-bullets">
-        <li>
-          Audited more than 7,000 customer records, identifying over 200 data
-          quality and integrity issues and recommending fixes projected to
-          improve accuracy by 15%.
-        </li>
-        <li>
-          Surfaced actionable insights on behavior and retention and translated
-          findings into business recommendations.
-        </li>
-        <li>
-          Developed Power BI dashboards and Excel visualizations and performance
-          reports to communicate insights to stakeholders.
-        </li>
-      </ul>
-    </article>
-
-  </div>
-</section>
-
-      <section id="skills">
-  <div class="section-heading">
-    <p class="section-label">SKILLS</p>
-    <h2>Technical Skills</h2>
-    <p class="section-intro">
-      Tools and technologies I use to analyze data, build visualizations,
-      and communicate insights.
-    </p>
-  </div>
-
-  <div class="skills-grid">
-
-    <div class="skill-category">
-      <h3>Programming & Data</h3>
-      <div class="skill-list">
-        <span>Python</span>
-        <span>SQL</span>
-        <span>R</span>
-        <span>Google BigQuery</span>
-        <span>Databricks</span>
-      </div>
-    </div>
-
-    <div class="skill-category">
-      <h3>Visualization & BI</h3>
-      <div class="skill-list">
-        <span>Power BI</span>
-        <span>Tableau</span>
-        <span>Excel</span>
-        <span>Google Analytics</span>
-      </div>
-    </div>
-
-    <div class="skill-category">
-      <h3>Analytics</h3>
-      <div class="skill-list">
-        <span>Data Cleaning</span>
-        <span>Data Validation</span>
-        <span>Hypothesis Testing</span>
-        <span>Regression Modeling</span>
-        <span>Statistical Analysis</span>
-      </div>
-    </div>
-
-    <div class="skill-category">
-      <h3>Platforms & Cloud</h3>
-      <div class="skill-list">
-        <span>AWS</span>
-        <span>GCP</span>
-        <span>Google Cloud</span>
-        <span>CRM</span>
-        <span>Amazon Vendor</span>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-      <!-- EDUCATION -->
-
-<section id="education">
-  <div class="section-heading">
-    <p class="section-label">EDUCATION</p>
-    <h2>Education</h2>
-  </div>
-
-  <div class="education-list">
-
-    <!-- San Diego State University -->
-    <article class="education-item">
-      <div class="education-header">
-        <div>
-          <h3>San Diego State University</h3>
-          <p class="education-school">Fowler College of Business</p>
-        </div>
-        <span class="education-date">Aug 2025 – Dec 2026</span>
-      </div>
-
-      <p class="education-degree">
-        Master of Business Administration (MBA)
-      </p>
-
-      <p class="education-detail">
-        Specialization in Information Systems • GPA: 3.93
-      </p>
-    </article>
-
-
-    <!-- Creighton University -->
-    <article class="education-item">
-      <div class="education-header">
-        <div>
-          <h3>Creighton University</h3>
-          <p class="education-school">Heider College of Business</p>
-        </div>
-        <span class="education-date">Dec 2021</span>
-      </div>
-
-      <p class="education-degree">
-        Bachelor of Science
-      </p>
-
-      <p class="education-detail">
-        Business Intelligence & Analytics, Marketing • GPA: 4.0
-      </p>
-    </article>
-
-  </div>
-</section>
-
-<!-- CONTACT -->
-      
-<section id="contact">
-  <div class="contact-container">
-    <p class="section-label">CONTACT</p>
-    <h2>Let's Connect</h2>
-
-    <div class="contact-links">
-
-      <a href="mailto:lauri.higueras@gmail.com"
-         class="contact-button primary-button">
-        Email Me
-      </a>
-
-      <a href="https://www.linkedin.com/in/laura-higueras/"
-         target="_blank"
-         class="contact-button">
-        LinkedIn
-      </a>
-
-      <a href="https://github.com/laura-higueras"
-         target="_blank"
-         class="contact-button">
-        GitHub
-      </a>
-
-      <a href="Laura%20Higueras%20-%20Resume.pdf"
-       target="_blank"
-       class="contact-button">
-        View Resume
-      </a>
-
-    </div>
-  </div>
-</section>
+    </section>
 
   </main>
+
 
   <footer>
     <p>© 2026 Laura Higueras</p>
   </footer>
 
 </body>
+
 </html>
